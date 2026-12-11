@@ -199,5 +199,3 @@ flowchart TD
 <p align="center">This project is licensed under the <b>MIT License</b>.</p>
 
 <p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
-
-<p align="center"><img src="docs/images/logo.png" alt="RentConnect logo" width="72" /></p>
