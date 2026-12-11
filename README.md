@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner.svg" alt="RentConnect: A Smart Dormitory Management System" width="100%" />
+<img src="images/banner.svg" alt="RentConnect: A Smart Dormitory Management System" width="100%" />
 
 <br/>
 
@@ -58,9 +58,10 @@ RentConnect is an Android app for landlords/administrators and tenants. It keeps
 <h2 align="center">Global Goals and Users</h2>
 <p align="center"><sub>The goals RentConnect supports, and who it serves</sub></p>
 
-<p align="center"><img src="docs/images/sdg-cards.svg" alt="SDG 11 Sustainable Cities and Communities. SDG 9 Industry, Innovation and Infrastructure." width="100%" /></p>
-
-<p align="center"><img src="docs/images/audience-cards.svg" alt="Landlords and administrators manage rooms, tenants, billing, announcements and inquiries. Tenants check payments, send requests and read announcements." width="100%" /></p>
+| Category | Details |
+|---|---|
+| **Supported Sustainable Development Goals (SDGs)** | **SDG 11: Sustainable Cities and Communities** – Supports accessible and organized housing management by improving the connection between landlords and tenants. <br><br> **SDG 9: Industry, Innovation and Infrastructure** – Promotes digital innovation through a technology-based platform for efficient boarding house management and communication. |
+| **Primary Users** | **Landlords / Administrators** – Manage rooms, tenant information, billing records, announcements, and inquiries. <br><br> **Tenants** – View available rooms, check payment information, send requests or inquiries, and receive announcements. |
 
 <p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
 
@@ -78,13 +79,6 @@ RentConnect is an Android app for landlords/administrators and tenants. It keeps
 
 <h2 align="center">Features and Functionalities</h2>
 <p align="center"><sub>Eight features, from sign-in to presence</sub></p>
-
-<p align="center"><img src="docs/images/feature-cards.svg" alt="Eight features: login and role-based access, registration with invite code, room management, tenant management and room assignment, announcements, billing records and payment status, inquiries and maintenance requests, BLE presence monitoring." width="100%" /></p>
-
-<details>
-<summary><b>Read the full feature descriptions</b></summary>
-
-<br/>
 
 | Feature | What it does |
 |:--|:--|
@@ -143,13 +137,6 @@ flowchart TD
 <h2 align="center">Technology Stack</h2>
 <p align="center"><sub>The layers of the building, from the rooftop to the basement</sub></p>
 
-<p align="center"><img src="docs/images/tech-stack.svg" alt="Frontend: Kotlin 2.2.21, Jetpack Compose BOM 2025.12.00, Material 3, Navigation Compose 2.9.6, Hilt 2.57.2, Coil 2.7.0, MVVM with repositories and coroutines, minimum SDK 26 and target SDK 36. Backend: Supabase Kotlin client 3.5.0 with Auth, Postgres and Storage, Ktor 3.0.3 and HTTPS. Database: PostgreSQL on Supabase with Row Level Security, and DataStore 1.2.0 for local settings." width="100%" /></p>
-
-<details>
-<summary><b>Stack details by layer</b></summary>
-
-<br/>
-
 | Layer | Technologies |
 |:--|:--|
 | **Frontend** | Kotlin 2.2.21 · Jetpack Compose (BOM 2025.12.00) with Material 3 · Navigation Compose 2.9.6 · Hilt 2.57.2 · Coil 2.7.0 · MVVM with repositories and coroutines · Minimum SDK 26, target SDK 36 |
@@ -165,13 +152,6 @@ flowchart TD
 
 <h3 align="center">For Landlords and Administrators</h3>
 
-<p align="center"><img src="docs/images/steps-landlord.svg" alt="Landlord guide in seven steps: register and log in, add rooms, assign tenants, post announcements, create bills, handle inquiries, monitor presence." width="100%" /></p>
-
-<details>
-<summary><b>Read the landlord steps in full</b></summary>
-
-<br/>
-
 1. Register as a landlord and log in.
 2. Add rooms in **Room Management** (room number and monthly rent), and edit or deactivate them when needed.
 3. Share your invite code with tenants, then assign each tenant a room in **Tenant Management**.
@@ -180,16 +160,7 @@ flowchart TD
 6. Open inquiries and mark them **In Progress** or **Resolved**.
 7. In **Tenant Presence**, set up your device as the beacon, generate an enrollment QR for each tenant, and check the "Who is currently detected?" list.
 
-</details>
-
 <h3 align="center">For Tenants</h3>
-
-<p align="center"><img src="docs/images/steps-tenant.svg" alt="Tenant guide in five steps: register and log in, view payments, send requests, read announcements, and optionally turn on presence monitoring." width="100%" /></p>
-
-<details>
-<summary><b>Read the tenant steps in full</b></summary>
-
-<br/>
 
 1. Register with the landlord's invite code and log in.
 2. Open **Payments** to see your balance, due date and paid records.
@@ -197,7 +168,6 @@ flowchart TD
 4. Open **News** to read announcements.
 5. Optional: open **Device & Presence Monitoring**, grant Bluetooth permission, scan the landlord's QR code and start monitoring. You can stop at any time.
 
-</details>
 
 <p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
 
@@ -227,5 +197,7 @@ flowchart TD
 <h2 align="center">License</h2>
 
 <p align="center">This project is licensed under the <b>MIT License</b>.</p>
+
+<p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
 
 <p align="center"><img src="docs/images/logo.png" alt="RentConnect logo" width="72" /></p>
