@@ -80,23 +80,25 @@ RentConnect is an Android app for landlords/administrators and tenants. It keeps
 <h2 align="center">Features and Functionalities</h2>
 <p align="center"><sub>Eight features, from sign-in to presence</sub></p>
 
-| Feature | What it does |
-|:--|:--|
-| **Login and role-based access** | Users sign in with email and password, and the server decides whether they see the landlord or tenant app. |
-| **Registration with invite code** | Tenants join the correct dormitory using the landlord's code. |
-| **Room management** | Landlords add rooms with a number and monthly rent, edit them, and set them active or inactive. |
-| **Tenant management and room assignment** | Landlords view the tenant directory and assign or change each tenant's room. |
-| **Announcements** | Landlords create, edit and publish announcements with an optional image, and tenants read them in News. |
-| **Billing records and payment status** | Landlords create bills with amount and due date and record payments, and tenants see their remaining balance and paid records. |
-| **Inquiries and maintenance requests** | Tenants submit a category, description, up to 3 photos and a priority, and landlords mark each one In Progress or Resolved. |
-| **BLE presence monitoring** | The landlord's device acts as the beacon, tenant devices are enrolled by QR code, and the landlord sees a "Who is currently detected?" list. |
+| 🚀 Feature | Description |
+|---|---|
+| 🔐 Authentication | Secure login with role-based access |
+| 🏠 Room Management | Manage room availability and assignments |
+| 👥 Tenant Management | Organize tenant records and occupancy |
+| 📢 Announcements | Share important dorm updates |
+| 💰 Billing Records | Track payments and balances |
+| 🛠 Maintenance Requests | Submit and resolve concerns |
+| 🔵 BLE Monitoring | Detect nearby enrolled residents |
 
 </details>
 
 <p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
 
-<h2 align="center">How the System Works</h2>
-<p align="center"><sub>From login to presence, in one view</sub></p>
+<h2 align="center">System Architecture</h2>
+
+<p align="center">
+<sub>How users, mobile devices, BLE, and cloud services communicate</sub>
+</p>
 
 ```mermaid
 flowchart TD
@@ -180,15 +182,67 @@ flowchart TD
 
 <p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
 
+<a name="developers"></a>
+
 <h2 align="center">Developers</h2>
-<p align="center"><sub>Group 6 · CS 3104 · Batangas State University, Alangilan Campus</sub></p>
 
-<div align="center">
+<p align="center">
+  <sub>Group 6 · CS 3104 · Batangas State University, Alangilan Campus</sub>
+</p>
 
-| Developer | Role |
-|:--|:--|
-| **Julian Carlo C. Magbuhat** (Group Leader) | Lead Developer for backend, admin module and BLE integration |
-| **Niela Alena V. De Gracia** | Project Manager, UI/UX Designer and Mobile Developer |
+<table align="center">
+<tr><td width="50%" align="center" valign="top">
+
+<br>
+<img src="https://github.com/juliancarlomagbuhat.png?size=120" width="100" height="100">
+<br>
+<b>Julian Carlo C. Magbuhat</b>
+<br>
+<a href="https://github.com/juliancarlomagbuhat">
+<sub>@juliancarlomagbuhat</sub>
+</a> <br><br>
+<img src="https://img.shields.io/badge/Group_Leader-087987?style=flat-square">
+<br>
+<img src="https://img.shields.io/badge/Backend_Development-3DB86B?style=flat-square">
+<br>
+<img src="https://img.shields.io/badge/Admin_Module-F47B61?style=flat-square">
+<br>
+<img src="https://img.shields.io/badge/BLE_Integration-8A2BE2?style=flat-square">
+<br>
+<sub>
+Leads backend development, manages the admin module,
+and integrates BLE functionality.
+</sub>
+
+<br><br>
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<br>
+<img src="https://github.com/nielaalena.png?size=120" width="100" height="100">
+<br>
+<b>Niela Alena V. De Gracia</b>
+<br>
+<a href="https://github.com/nielaalena">
+<sub>@nielaalena</sub>
+</a> <br><br>
+
+<img src="https://img.shields.io/badge/Project_Manager-087987?style=flat-square">
+<br>
+<img src="https://img.shields.io/badge/UI%2FUX_Designer-F47B61?style=flat-square">
+<br>
+<img src="https://img.shields.io/badge/Mobile_Developer-3DB86B?style=flat-square">
+<br>
+<sub>
+Handles project coordination, UI/UX design,
+and mobile application development.
+</sub>
+
+<br><br>
+
+</td>
 
 </div>
 
