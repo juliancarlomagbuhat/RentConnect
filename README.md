@@ -82,13 +82,13 @@ RentConnect is an Android app for landlords/administrators and tenants. It keeps
 
 | 🚀 Feature | Description |
 |---|---|
-| 🔐 Authentication | Secure login with role-based access |
-| 🏠 Room Management | Manage room availability and assignments |
-| 👥 Tenant Management | Organize tenant records and occupancy |
-| 📢 Announcements | Share important dorm updates |
-| 💰 Billing Records | Track payments and balances |
-| 🛠 Maintenance Requests | Submit and resolve concerns |
-| 🔵 BLE Monitoring | Detect nearby enrolled residents |
+|  Authentication | Secure login with role-based access |
+|  Room Management | Manage room availability and assignments |
+|  Tenant Management | Organize tenant records and occupancy |
+|  Announcements | Share important dorm updates |
+|  Billing Records | Track payments and balances |
+|  Maintenance Requests | Submit and resolve concerns |
+|  BLE Monitoring | Detect nearby enrolled residents |
 
 </details>
 
@@ -243,7 +243,7 @@ and mobile application development.
 <br><br>
 
 </td>
-
+</table>
 </div>
 
 <p align="center"><img src="docs/images/divider.svg" alt="" width="100%" /></p>
